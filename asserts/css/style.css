@@ -1,0 +1,61 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+.nav-items{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items : center;
+    justify-content: space-around;  
+}
+
+.nav-items li a{
+     text-decoration: none;
+      color: #fff;  
+      font-size: 20px;
+}
+
+.navbar{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items : center;
+    justify-content: space-between;
+    background-color: brown;
+    padding: 10px;
+}
+
+.logo img{
+    height: 100px;
+}
+
+h1{
+    text-align: center;
+}
+
+.hai{
+    text-align: center;
+    background-color: bisque;
+    padding: 25px;
+}
+.hai img{
+    padding: 20px;
+    background-color: brown;
+    background-image: url('');
+}
+.back{
+    background-image: url('../asserts/images/ddugky2.jpg');
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 50px;
+    /* opacity: 0.5; */
+    position: relative;
+}
+.back h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-weight:bolder;
+}
